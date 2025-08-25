@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NDT Chatbot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .chat-container {
+            background-color: #ffffff10;
+            border: 1px solid #ffffff33;
+            backdrop-filter: blur(15px);
+            border-radius: 15px;
+            padding: 30px;
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #f0f0f0;
+        }
+
+        .chatbox {
+            background-color: #ffffff08;
+            border-radius: 10px;
+            padding: 15px;
+            height: 300px;
+            overflow-y: auto;
+            margin-bottom: 20px;
+            color: #eee;
+        }
+
+        .chatbox::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .chatbox::-webkit-scrollbar-thumb {
+            background-color: #ccc;
+            border-radius: 5px;
+        }
+
+        .input-group {
+            display: flex;
+        }
+
+        .input-group input {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px 0 0 8px;
+            outline: none;
+        }
+
+        .input-group button {
+            padding: 12px 20px;
+            border: none;
+            background-color: #00c9a7;
+            color: white;
+            font-weight: bold;
+            border-radius: 0 8px 8px 0;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .input-group button:hover {
+            background-color: #009e80;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 10px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="chat-container">
+        <h2>🤖 NDT AI Chatbot</h2>
+
+        <div class="chatbox" id="chatDisplay">
+            <p><strong>Bot:</strong> Hello! Ask me anything about the NDT platform.</p>
+        </div>
+
+        <form method="get" action="/chatbot/get-response/" class="input-group">
+            <input type="text" name="message" id="userMessage" placeholder="Type your message..." required>
+            <button type="submit">Send</button>
+        </form>
+
+        <div class="footer">Powered by Django & Python | © 2025</div>
+    </div>
+</body>
+</html>

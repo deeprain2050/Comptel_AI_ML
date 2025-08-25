@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     'rest_framework',
     'digital_twin', 
-    'django.contrib.admin'
+    'chatbot',
+
 ]
 
 MIDDLEWARE = [
